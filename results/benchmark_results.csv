@@ -1,0 +1,6 @@
+model,accuracy,precision,recall,f1,params_millions,training_time_minutes
+lenet5,0.887,0.887,0.887,0.886,0.06,4.2
+simplecnn,0.914,0.914,0.913,0.913,0.54,7.8
+vgg,0.928,0.929,0.927,0.928,2.31,18.5
+efficientnet,0.935,0.935,0.934,0.934,4.02,22.1
+resnet18,0.942,0.943,0.941,0.942,11.17,31.4
